@@ -92,8 +92,8 @@ Everything gets logged to `bot.log`:
 
 Example log:
 ```
-2025-11-20 10:30:45 - BinanceBot - INFO - Placing MARKET order: BUY 0.01 BTCUSDT
-2025-11-20 10:30:46 - BinanceBot - INFO - Order placed successfully: 123456789
+2025-11-19 10:30:45 - BinanceBot - INFO - Placing MARKET order: BUY 0.01 BTCUSDT
+2025-11-19 10:30:46 - BinanceBot - INFO - Order placed successfully: 123456789
 ```
 
  Validation
